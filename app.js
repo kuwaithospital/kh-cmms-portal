@@ -133,7 +133,7 @@ async function api(a,body={}){
  if(!CFG.API_URL||/PASTE/.test(CFG.API_URL))throw Object.assign(new Error('config'),{j:{ok:false,err:'config'}});
  const r=await fetch(CFG.API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({a,s:S.sess?S.sess.s:'',...body})});
  let j;try{j=await r.json()}catch(e){j={ok:false,err:'http'+r.status}}
- if(j&&j.err==='session'&&S.user){A.logout();toast(t('sessEnd'))}
+ if(j&&j.err==='session'&&S.user&&!S.booting){A.logout();toast(t('sessEnd'))}
  if(!j||!j.ok)throw Object.assign(new Error(j&&j.err||'error'),{j:j||{}});
  return j}
 /* writes are queued on the device first, so nothing is lost if the connection drops */
@@ -970,7 +970,9 @@ const saveItem=(x,add)=>save('BathItems',add?'add':'update',{Key:x.k,EN:x.en,AR:
 const saveSup=(row,act,d)=>save('Supervisors','update',row,act||'a_cfg',d);
 function enterSess(j){S.sess={s:j.s,...j.user};try{sessionStorage.setItem('khc-sess',JSON.stringify(S.sess))}catch(e){}
  S.user=j.user.id;S.role=j.user.role;S.pend=null;S.view='dash';S.sfloor=null;S.last=Date.now();S.booting=true;S.busy=false;S.lerr='';paint();
- load().then(()=>{S.booting=false;paint();scrollTo(0,0);flush()}).catch(e=>{S.booting=false;S.lerr=e.j&&e.j.err==='config'?t('cfgErr'):t('netErr');A.logout(true)})}
+ /* Excel Online can take a few seconds before a new session row is visible, so the first load retries */
+ const first=n=>load().catch(e=>{if(n>0&&!(e.j&&e.j.err==='config'))return new Promise(r=>setTimeout(r,3000)).then(()=>first(n-1));throw e});
+ first(5).then(()=>{S.booting=false;paint();scrollTo(0,0);flush()}).catch(e=>{S.booting=false;S.lerr=e.j&&e.j.err==='config'?t('cfgErr'):t('netErr');A.logout(true)})}
 let MSAL=null;
 function msalApp(){if(MSAL||!window.msal||!CFG.MS_CLIENT_ID)return MSAL;MSAL=new window.msal.PublicClientApplication({auth:{clientId:CFG.MS_CLIENT_ID,authority:'https://login.microsoftonline.com/'+CFG.MS_TENANT_ID,redirectUri:CFG.REDIRECT_URI||location.href.split('#')[0].split('?')[0]},cache:{cacheLocation:'sessionStorage'}});return MSAL}
 function msErr(e){const j=e&&e.j||{},m=String(e&&(e.errorMessage||e.message)||'');return j.err==='notmgr'?t('notMgr'):j.err==='config'?t('cfgErr'):/AADSTS50020|AADSTS50034/.test(m)?t('notMgr'):t('netErr')+(e&&e.errorCode?' ('+e.errorCode+')':'')}
