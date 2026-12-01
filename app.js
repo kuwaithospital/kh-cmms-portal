@@ -86,7 +86,7 @@ Object.assign(T.en,{cleanerW:'cleaner',checkedBy:'checked by',checkIt:'Check and
  wb:'Hospital workbook',wbS:'All records are saved in the KH Cleaning Excel workbook on OneDrive. Open it read-only; do not rename tables or columns.',wbOpen:'Open workbook',
  bk1:'Version history',bkOd:'OneDrive keeps previous versions of the workbook, so an earlier copy can be restored from OneDrive if needed.',wbRules:'Keep the workbook closed in desktop Excel',wbRulesS:'If the file is open and locked in desktop Excel, saves wait until it is closed. Viewing in Excel for the web is fine.',
  syncQ:'Saving status',syncOk:'Everything is saved.',reloadNow:'Refresh',savedT:'Saved',photoView:'View photo',uploading:'Uploading photo…',photoFail:'Photo could not be uploaded. Check the connection and try again.',exists:'This already exists.',
- a_sign:'Signed sheet',a_assign:'Assigned cleaner',a_verify:'Verified round',notAssigned:'No cleaner assigned yet for this wing today.',previewStaff:'Open cleaner page',a_logout:'Signed out'});
+ a_sign:'Signed sheet',a_assign:'Assigned cleaner',a_verify:'Verified round',notAssigned:'No cleaner assigned yet for this wing today.',previewStaff:'Open cleaner page',a_logout:'Signed out',empFixed:'The employee number cannot be changed because the PIN is tied to it. To change it, add a new supervisor and deactivate this one.',selfFixed:'You cannot change your own email or role. Ask another Admin.',selAll:'Select all',saveB:'Save',clearAll:'Clear all',noSups:'No supervisors yet. Add them in Management → Supervisor accounts.'});
 Object.assign(T.ar,{cleanerW:'عامل النظافة',checkedBy:'تحقق منها',checkIt:'تحقق وتأكيد',checkedT:'تم التحقق',teamTab:'فريق الطابق',teamN:'في الفريق',teamAdd:'إضافة عامل نظافة لهذا الطابق',teamHelp:'يحصل كل عامل على رابط واتساب خاص به. يفتح: #. يمكن لأي عضو في الفريق تعليم أي مهمة، وتُسجّل كل علامة باسم من قام بها.',teamCovers:'منطقة العناية بالطابق',teamCovHint:'اختر منطقة أو أكثر',teamCovNone:'اختر منطقة واحدة على الأقل.',teamAddBtn:'إضافة إلى فريق الطابق',teamRules:'أضف عاملاً أو اثنين أو ثلاثة أو أكثر. إضافة عامل لا تحذف الآخرين. إضافة نفس الرقم مرة أخرى تستبدل رابطه.',teamToday:'الفريق اليوم',teamNone:'لا يوجد عمال في هذا الطابق بعد. أضف أول عامل.',teamNoneShort:'لا يوجد فريق',teamRemove:'إزالة من الفريق',teamRemoveQ:'إزالة # من فريق هذا الطابق؟ سيتوقف رابطه.',teamRemoved:'تمت الإزالة من الفريق',teamAdded:'تمت إضافة # إلى فريق الطابق',teamHere:'العمال في هذه المنطقة',teamManage:'فريق الطابق',teamNoneHere:'لا يوجد عامل لهذه المنطقة بعد. أضفه من تبويب فريق الطابق.',floorsNoTeam:'طوابق بلا فريق',allFloorsB:'كل الطوابق',allFloors:'كل الطوابق',floorsN:'الطوابق',wingsNoC:'أجنحة بلا عامل',overdueTasks:'مهام متأخرة',pickFloor:'اختر طابقاً لتعيين العمال والجداول.',yours:'طابقك',noCleaner:'بلا عامل',noMine:'لا توجد طوابق معيّنة لك. اختر كل الطوابق.',areaQ:'من ينظف أي منطقة؟',fullFloor:'الطابق كامل',assignFull:'عامل النظافة للطابق كامل اليوم',saveAssignF:'حفظ للطابق كامل',notAssignedF:'لم يُعيَّن عامل للطابق كامل بعد. اختر هذا عندما يغطي عامل واحد الجناحين.',fullReplace:'الحفظ هنا يعيّن عاملاً واحداً للجناحين.',partOfFull:'هذا العامل يغطي الطابق كامل (الجناحين). لتقسيم الطابق، عيّن عاملاً لهذا الجناح هنا.',assignFor:'مدة التعيين',perDay:'اليوم',perWeek:'أسبوع',perMonth:'شهر',perTodayOnly:'اليوم فقط. ينتهي الرابط بنهاية وردية اليوم.',perRange:'من #1 إلى #2 (#3 يوم). رابط واحد للفترة كلها.',perUntil:'معيّن حتى #. يعمل الرابط نفسه كل يوم حتى ذلك التاريخ.',toastAssignN:'تم تعيين العامل لمدة # يوم',perCustom:'(تاريخ انتهاء مختار)',perTap:'اضغط على يوم لتغيير آخر يوم',cardT:'بطاقة التهنئة',cardMaking:'جارٍ تجهيز البطاقة…',shareWa:'مشاركة عبر واتساب',download:'تنزيل',cardAttach:'تم تنزيل البطاقة. أرفقها في محادثة واتساب.',poster:'ملصق لوحة الإعلانات',posterSub:'أضف صورة كل فائز ثم اطبع الملصق بحجم A4 للوحة الإعلانات.',printPoster:'طباعة الملصق',photoSaved:'تم حفظ الصورة',stars:'نجم الشهر',starsSub:'التقدير',cleanerOM:'نجم الشهر لخدمات البيئة (EVS)',supOM:'المشرف المثالي',leading:'المتصدر حتى الآن',noWinner:'لا توجد سجلات كافية بعد',minDays:'يجب العمل # أيام على الأقل في الشهر للترشح.',score:'النتيجة',bathRate:'جولات دورات المياه المنجزة',roomRate:'ورديات الغرف المغطاة',taskRate:'المهام المنجزة',onTime:'في الوقت',checked2:'سجلات العمال المراجَعة خلال ساعتين',daysW:'الأيام',cert:'الشهادة',sendCongrats:'إرسال التهنئة',cleanersBoard:'عمال النظافة',supsBoard:'المشرفون',month:'الشهر',cleaner:'عامل النظافة',inProgress:'الشهر ما زال جارياً. يُحدَّد الفائزون تلقائياً في #.',howScored:'طريقة احتساب النتيجة',ruleC:'عمال النظافة: نسبة جولات دورات المياه التي سجّلوها أثناء تعيينهم (60%) ونسبة ورديات الغرف التي غطّوها في الطوابق التي فيها غرف (40%). في الطوابق بلا غرف تُحتسب جولات دورات المياه 100%.',ruleS:'المشرفون: نسبة المهام المجدولة المنجزة في طوابقهم (50%)، ونسبة المنجز خلال ساعة من موعده (25%)، ونسبة سجلات العمال التي راجعوها خلال ساعتين (25%).',ruleMin:'للترشح يجب العمل # أيام على الأقل في الشهر. عند التعادل يفوز صاحب السجلات الأكثر.',ruleAuto:'في نهاية كل شهر يُحفظ الفائزون تلقائياً ويظهرون لهم: المشرف في التطبيق وعامل النظافة في صفحة القائمة.',certT:'شهادة تقدير',certP:'تُمنح هذه الشهادة بكل فخر إلى',certThanks:'تقديراً للتفاني المتميز في النظافة وسلامة المرضى في مستشفى الكويت.',print:'طباعة',congratsTitle:'تهانينا!',congratsSup:'أنت المشرف المثالي لشهر #. شكراً لعملك المتميز.',a_award:'نجم الشهر',issueT:'بند غير سليم',cleaningsWord:'مرات تنظيف',cleanedTimes:'نُظفت # مرة في هذه الوردية',verifyAll:'تحقق ووقّع (#)',addCleaning:'تسجيل التنظيف رقم #',recordCleaning:'تسجيل التنظيف',timesCol:'المرات',notYet3:'لم تُنجز بعد',rooms:'غرف المرضى',room:'غرفة',roomsWord:'غرف',roomsDone:'غرف منجزة',shD:'الوردية النهارية 06:00–18:00',shN:'الوردية الليلية 18:00–06:00',now:'الآن',bathShort:'جدول العناية بالطابق',roomsHint:'✓ نُظفت · ×2 نُظفت مرتين · ✗ بند غير سليم (اضغط على الغرفة لمعرفته). اضغط على الغرفة لتسجيل تنظيف أو التحقق من سجلات العامل.',saveRoom:'حفظ الغرفة',roomSheet:'تنظيف غرف المرضى',m_rooms:'غرف المرضى',addRoom:'إضافة غرفة',a_room:'تنظيف غرفة',result:'النتيجة',roomItems:'بنود فحص الغرفة',roomsMg:'الغرف التي يسجّلها عامل النظافة مرتين يومياً. اضغط على رقم الغرفة لإيقافها أو تفعيلها.',takePhoto:'التقاط صورة',gallery:'المعرض',upTo3:'حتى 3 صور',max3:'حتى 3 صور لكل إدخال.',photos:'الصور',sample:'',appliesTom:'تُحفظ التغييرات في ملف Excel فوراً، ولا تتغير السجلات المنجزة.',
  mgrLogin:'المدراء',mgrLoginS:'استخدم حساب Microsoft 365 الخاص بمستشفى الكويت.',msBtn:'تسجيل الدخول عبر Microsoft',or:'أو',supLogin:'مشرفو النظافة',signinS:'استخدم الرقم الوظيفي والرمز السري الشخصي.',
  loginHelp:'ينشئ مسؤول النظام حسابات المشرفين. نسيت الرمز؟ اطلب من المسؤول إعادة تعيينه.',loadingT:'جارٍ التحميل…',loadingS:'جلب بيانات اليوم من ملف المستشفى.',
@@ -95,7 +95,7 @@ Object.assign(T.ar,{cleanerW:'عامل النظافة',checkedBy:'تحقق من�
  wb:'ملف المستشفى',wbS:'تُحفظ جميع السجلات في ملف Excel على OneDrive. افتحه للقراءة فقط ولا تغيّر أسماء الجداول أو الأعمدة.',wbOpen:'فتح الملف',
  bk1:'سجل الإصدارات',bkOd:'يحتفظ OneDrive بالإصدارات السابقة من الملف، ويمكن استعادة نسخة سابقة عند الحاجة.',wbRules:'أبقِ الملف مغلقاً في Excel على الكمبيوتر',wbRulesS:'إذا كان الملف مفتوحاً ومقفلاً في Excel على الكمبيوتر، ينتظر الحفظ حتى يُغلق. العرض في Excel للويب لا يسبب مشكلة.',
  syncQ:'حالة الحفظ',syncOk:'تم حفظ كل شيء.',reloadNow:'تحديث',savedT:'تم الحفظ',photoView:'عرض الصورة',uploading:'جارٍ رفع الصورة…',photoFail:'تعذّر رفع الصورة. تحقق من الاتصال وحاول مرة أخرى.',exists:'موجود مسبقاً.',
- a_sign:'توقيع الورقة',a_assign:'تعيين عامل نظافة',a_verify:'تحقق من جولة',notAssigned:'لم يُعيَّن عامل نظافة لهذا الجناح اليوم.',previewStaff:'فتح صفحة العامل',a_logout:'تسجيل خروج'});
+ a_sign:'توقيع الورقة',a_assign:'تعيين عامل نظافة',a_verify:'تحقق من جولة',notAssigned:'لم يُعيَّن عامل نظافة لهذا الجناح اليوم.',previewStaff:'فتح صفحة العامل',a_logout:'تسجيل خروج',empFixed:'لا يمكن تغيير الرقم الوظيفي لأن الرمز السري مرتبط به. لتغييره أضف مشرفاً جديداً وأوقف هذا الحساب.',selfFixed:'لا يمكنك تغيير بريدك الإلكتروني أو دورك. اطلب ذلك من مسؤول آخر.',selAll:'تحديد الكل',saveB:'حفظ',clearAll:'إلغاء التحديد',noSups:'لا يوجد مشرفون بعد. أضفهم من الإدارة ← حسابات المشرفين.'});
 const S={lang:'en'};
 const t=k=>T[S.lang][k]??T.en[k]??k;
 const L=o=>o?(S.lang==='ar'?o.ar||o.en:o.en):'';
@@ -139,12 +139,12 @@ async function api(a,body={}){
 /* writes are queued on the device first, so nothing is lost if the connection drops */
 const Q={k:'khc-queue',get(){try{return JSON.parse(localStorage.getItem(this.k)||'[]')}catch(e){return[]}},set(v){try{localStorage.setItem(this.k,JSON.stringify(v))}catch(e){}}};
 let flushing=false;
-function save(table,op,row,act,detail){const q=Q.get();q.push({table,op,row,key:Object.keys(row)[0],act:act||'a_cfg',detail:detail||'',at:Date.now()});Q.set(q);S.queue=q.length;flush()}
+function save(table,op,row,act,detail,kv){const q=Q.get(),key=Object.keys(row)[0];q.push({table,op,row,key,kv:kv??row[key],act:act||'a_cfg',detail:detail||'',at:Date.now()});Q.set(q);S.queue=q.length;flush()}
 async function flush(){if(flushing||!S.sess||!S.user)return;flushing=true;
  try{
   for(;;){const x=Q.get()[0];if(!x)break;
    const drop=()=>{const q=Q.get();if(q[0]&&q[0].at===x.at&&q[0].row[q[0].key]===x.row[x.key])q.shift();Q.set(q)};
-   try{await api('write',{table:x.table,op:x.op,key:x.key,kv:x.row[x.key],row:x.row,act:x.act,detail:x.detail});drop();S.online=true}
+   try{await api('write',{table:x.table,op:x.op,key:x.key,kv:x.kv??x.row[x.key],row:x.row,act:x.act,detail:x.detail});drop();S.online=true}
    catch(e){if(e.j&&e.j.err&&e.j.err!=='config'){drop();toast(t('saveFail')+' ('+e.j.err+')')}else{S.online=false;break}}}
  }finally{flushing=false;S.queue=Q.get().length;if(!S.layer&&!document.activeElement?.matches('input,select,textarea'))paint()}}
 const queued=(table,id)=>Q.get().filter(x=>x.table===table&&(id==null||x.row[x.key]===id));
@@ -160,7 +160,7 @@ async function pinHash(u,p){const b=await crypto.subtle.digest('SHA-256',new Tex
 
 /* turn workbook rows into the app's lists */
 function ingest(j){
- if(j.floors)FLOORS=j.floors.map(r=>({id:String(r.ID).trim(),name:r.Name||'',nameAr:r.NameAR||'',type:r.Type||'patient',sup:r.Supervisor||null,active:yes(r.Active),
+ if(j.floors)FLOORS=j.floors.map(r=>({id:String(r.ID).trim(),name:r.Name||'',nameAr:r.NameAR||'',type:r.Type||'patient',sups:String(r.Supervisor||'').split(',').map(x=>x.trim().toUpperCase()).filter(Boolean),sup:String(r.Supervisor||'').split(',')[0].trim().toUpperCase()||null,active:yes(r.Active),
   wings:String(r.Wings??'L,R').split(',').map(x=>x.trim()).filter(Boolean),shift:r.Shift||'sh2',daysOff:String(r.DaysOff||'').split(',').filter(x=>x.trim()!=='').map(Number),off:[],extra:[]}));
  if(j.sups)SUPS=j.sups.map(r=>({id:String(r.EmpNo).toUpperCase(),en:r.Name||r.EmpNo,ar:r.NameAR||r.Name||r.EmpNo,st:String(r.Status||'Active').toLowerCase(),phone:r.Phone||''}));
  if(j.mgrs)MGRS=j.mgrs.map(r=>({id:String(r.Email).toLowerCase(),en:r.Name||r.Email,ar:r.Name||r.Email,role:String(r.Role||'Manager'),st:yes(r.Active)?'active':'inactive'}));
@@ -196,7 +196,9 @@ const SLOTS={shift:[[660,'shiftM'],[1020,'shiftE'],[1320,'shiftN']],twice:[[720,
 let TPL={patient:[],clinic:[],surgical:[],office:[],ground:[],basement:[],parking:[]},SUPS=[],MGRS=[],FLOORS=[],ROOMS=[],RITEMS=[];
 const fname=f=>!f?'':f.name?(S.lang==='ar'&&f.nameAr?f.nameAr:f.name):f.id==='B'?(S.lang==='ar'?'السرداب':'Basement'):(S.lang==='ar'?'الطابق '+f.id:'Floor '+f.id);
 const supBy=id=>{if(!id)return null;const k=String(id);return SUPS.find(s=>s.id===k.toUpperCase())||MGRS.find(s=>s.id===k.toLowerCase())||(S.sess&&S.user===k?{id:k,en:S.sess.name||k,ar:S.sess.nameAr||S.sess.name||k,st:'active'}:{id:k,en:k,ar:k,st:'active'})};
-const supFloors=id=>FLOORS.filter(f=>f.sup===id&&f.active);
+const supFloors=id=>FLOORS.filter(f=>(f.sups||[]).includes(id)&&f.active);
+const setSups=(f,list)=>{f.sups=[...new Set(list)];f.sup=f.sups[0]||null};
+const supsL=f=>(f.sups||[]).map(id=>L(supBy(id))).join(', ');
 /* ================= Star of the Month: automatic monthly recognition for floor cleaners and supervisors ================= */
 let AWARDS=[];
 const mKey=d=>d.getFullYear()+'-'+pad(d.getMonth()+1);
@@ -231,7 +233,7 @@ function scoreMonth(k,j){const now=Date.now(),isDone=r=>r&&r.ID;
  /* ---- supervisors ---- */
  const a=mStart(k),b=new Date(Math.min(+mEnd(k),now));
  const tasksById={};[...Object.values(TPL).flat(),...FLOORS.flatMap(f=>f.extra)].forEach(x=>tasksById[x.id]=x);
- const sups=SUPS.filter(s=>s.st!=='inactive').map(s=>{const fl=FLOORS.filter(f=>f.active&&f.sup===s.id);if(!fl.length)return null;const ids=new Set(fl.map(f=>f.id));
+ const sups=SUPS.filter(s=>s.st!=='inactive').map(s=>{const fl=FLOORS.filter(f=>f.active&&(f.sups||[]).includes(s.id));if(!fl.length)return null;const ids=new Set(fl.map(f=>f.id));
   let due=0;for(let d=new Date(a);d<=b;d=new Date(+d+864e5))fl.forEach(f=>due+=countFor(f,d.getDay()));
   const done=(j.comp||[]).filter(r=>isDone(r)&&r.Status==='Done'&&ids.has(String(r.Floor)));
   let ot=0,otn=0;done.forEach(r=>{const tk=tasksById[String(r.Task)];if(!tk||tk.f==='weekly')return;const dm=SLOTS[tk.f][+r.Slot]?.[0];if(dm==null)return;const x=new Date(ts(r.DoneAt));otn++;if(x.getHours()*60+x.getMinutes()<=dm+60)ot++});
@@ -653,7 +655,7 @@ function vSup(){
   return head+`<main class="sbody wide">${off}${myAwardBanner()}
   <section class="sstats"><div><b class="num">${fl.length}</b><span>${t('floorsN')}</span></div><div class="${noC?'warn':''}"><b class="num">${noC}</b><span>${t('floorsNoTeam')}</span></div><div class="${od?'bad':''}"><b class="num">${od}</b><span>${t('overdueTasks')}</span></div></section>
   <div class="sfbar"><div class="seg">${[['all',t('allFloors'),fl.length],['mine',t('myFloors'),mine.length]].map(([k,l,n])=>`<button class="${sf===k?'on':''}" data-a="sfl" data-k="${k}">${l} <span class="num">${n}</span></button>`).join('')}</div><span class="sm mut">${t('pickFloor')}</span></div>
-  <div class="fgrid">${list.map(x=>{const s2=fstat(x),own=isMine(x),sp=x.sup&&!own?supBy(x.sup):null;
+  <div class="fgrid">${list.map(x=>{const s2=fstat(x),own=isMine(x),sp=x.sup&&!own?{en:supsL(x),ar:supsL(x)}:null;
   return `<button class="card fcard" data-a="sfloor" data-id="${x.id}">${ring(s2.p,s2.st)}<span style="min-width:0"><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><b style="font-size:18px">${esc(fname(x))}</b>${own?`<span class="pill b">${t('yours')}</span>`:''}</span><span class="mut sm">${esc(t('t_'+x.type))}${sp?' · '+esc(L(sp)):''}</span><span class="wls">${wingLine(x)}</span><span style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap"><span class="pill n">${s2.rem} ${t('remaining')}</span>${s2.o?`<span class="pill r">${s2.o} ${t('overdue')}</span>`:''}</span></span>${ic('chev','flip')}</button>`}).join('')||`<div class="card empty">${t('noMine')}</div>`}</div>
   <p class="xs mut" style="text-align:center">${t('sample')}</p></main>`}
  if(S.stab==='team')return head+`<main class="sbody wide">${off}${stabs(f)}${teamSup(f)}</main>`;
@@ -684,10 +686,10 @@ const findI=k=>{for(const f in S.day){const x=S.day[f].find(i=>i.k===k);if(x)ret
 /* ================= render: manager ================= */
 const NAV=[['dash','dash'],['hist','hist'],['reps','rep'],['stars','trophy'],['mgmt','gear'],['audit','log'],['guide','book']];
 function alertsList(){const a=[];
- for(const f of FLOORS.filter(x=>x.active)){const s=fstat(f),u=f.sup&&supBy(f.sup);
+ for(const f of FLOORS.filter(x=>x.active)){const s=fstat(f),u=(f.sups||[]).map(supBy).find(x=>x&&x.st==='locked');
   if(!f.sup)a.push({c:'r',f,b:fname(f)+' — '+t('alNo'),s:t('alNoS')});
   else if(u&&u.st==='locked')a.push({c:'r',f,b:t('alLock')+' — '+L(u),s:fname(f)+' · '+t('alLockS')});
-  if(s.o)a.push({c:s.o>3?'r':'y',f,b:fname(f)+' — '+s.o+' '+t('alOd'),s:f.sup?L(supBy(f.sup)):t('none')});
+  if(s.o)a.push({c:s.o>3?'r':'y',f,b:fname(f)+' — '+s.o+' '+t('alOd'),s:f.sup?supsL(f):t('none')});
   const bp=bProg(f);if(bp.missed>=2)a.push({c:bp.missed>3?'r':'y',f,b:fname(f)+' — '+bp.missed+' '+t('alMissed'),s:Object.entries(bp.wings).map(([w,x])=>L(WINGS[w])+' '+x.missed).join(' · ')})}
  return a}
 function vMgr(){
@@ -700,7 +702,7 @@ function vMgr(){
  <main class="main">${body}</main></div>`}
 function floorRows(statFn){
  return `<div class="bhead"><span>${t('floor')}</span><span>${t('type')}</span><span>${t('supervisor')}</span><span>${t('progress')}</span><span class="r">${t('rem')}</span><span class="r">${t('od')}</span><span>${t('last')}</span><span>${t('status')}</span></div>
- ${FLOORS.slice().reverse().filter(f=>f.active).map(f=>{const s=statFn(f),u=f.sup&&supBy(f.sup),col=s.st==='g'?'var(--g)':s.st==='y'?'var(--y)':'var(--r)';
+ ${FLOORS.slice().reverse().filter(f=>f.active).map(f=>{const s=statFn(f),u=f.sup&&{en:supsL(f),ar:supsL(f),st:(f.sups||[]).some(id=>supBy(id).st==='locked')?'locked':'active'},col=s.st==='g'?'var(--g)':s.st==='y'?'var(--y)':'var(--r)';
  return `<button class="frow" style="--st:${col}" data-a="open" data-id="${f.id}"><span class="fnum">${f.id}</span><span><b>${esc(fname(f))}</b><span class="sm mut">${esc(t('t_'+f.type))}</span></span>
  <span class="sm">${u?esc(L(u))+(u.st==='locked'?' '+ic('lock'):''):`<span style="color:var(--r);font-weight:600">${t('none')}</span>`}</span>
  <span class="pc"><span class="bar ${s.st==='r'?'r':s.st==='y'?'y':''}"><i style="width:${s.p}%"></i></span><span class="num">${s.p}%</span></span>
@@ -724,7 +726,7 @@ function recentCard(){return `<section class="card panel"><div style="display:fl
 function drawer(){
  const f=FLOORS.find(x=>x.id===S.drawer.f),past=S.drawer.date,day=past?dayFor(past):S.day;
  if(!day||!f)return `<div class="scrim" data-a="closeL"><aside class="drawer" data-stop>${loadingView()}</aside></div>`;
- const list=day[f.id]||[],s=past?{...fstat(f,list),o:0}:fstat(f),u=f.sup&&supBy(f.sup);
+ const list=day[f.id]||[],s=past?{...fstat(f,list),o:0}:fstat(f),u=f.sup&&{en:supsL(f),ar:supsL(f)};
  if(past){s.st=s.d===s.n?'g':'y'}
  const groups={};list.forEach(i=>(groups[i.t.a]=groups[i.t.a]||[]).push(i));
  return `<div class="scrim" data-a="closeL"><aside class="drawer" role="dialog" aria-modal="true" aria-label="${esc(fname(f))}" data-stop>
@@ -742,7 +744,7 @@ function drawer(){
 function vHist(){
  const h=S.hist,day=dayFor(h.date);if(!day)return `<div class="top"><div><div class="mut">${t('hist')}</div><h1>${fD(h.date+'T12:00',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</h1></div></div>${loadingView()}`;let rows=[];
  for(const f of FLOORS){if(h.f&&f.id!==h.f)continue;for(const i of day[f.id]||[]){
-  if(h.s&&f.sup!==h.s)continue;if(h.a&&i.t.a!==h.a)continue;const st=i.done?(i.done.late?'late':'done'):'nd';if(h.st&&st!==h.st)continue;rows.push({f,i,st})}}
+  if(h.s&&!(f.sups||[]).includes(h.s))continue;if(h.a&&i.t.a!==h.a)continue;const st=i.done?(i.done.late?'late':'done'):'nd';if(h.st&&st!==h.st)continue;rows.push({f,i,st})}}
  const tot=rows.length,dn=rows.filter(r=>r.st!=='nd').length;
  const opt=(arr,v)=>arr.map(([k,l])=>`<option value="${k}" ${v===k?'selected':''}>${esc(l)}</option>`).join('');
  return `<div class="top"><div><div class="mut">${t('hist')}</div><h1>${fD(h.date+'T12:00',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</h1></div></div>
@@ -756,7 +758,7 @@ function vHist(){
  ${!h.f?`<section class="card board">${floorRows(f=>{const s=fstat(f,day[f.id]||[]);s.o=0;s.st=s.d===s.n?'g':'y';return s}).replaceAll('data-a="open"','data-a="openp"')}</section>`:''}
  <section class="card"><div class="scroll"><table class="stack"><thead><tr><th>${t('when')}</th><th>${t('floor')}</th><th>${t('area')}</th><th>${t('task')}</th><th>${t('status')}</th><th>${t('supervisor')}</th><th>${t('notes')}</th></tr></thead><tbody>
  ${rows.length?rows.slice(0,150).map(({f,i,st})=>`<tr><td class="num nw">${i.done?fT(i.done.at):m2t(i.due===1439?1380:i.due)}</td><td class="nw">${esc(fname(f))}</td><td>${esc(areaL(i.t.a))}</td><td>${esc(L(i.t))}</td>
- <td><span class="pill ${st==='done'?'g':st==='late'?'y':'r'}">${st==='done'?t('completed'):st==='late'?t('doneLate'):t('notDone')}</span></td><td class="nw">${i.done?esc(L(supBy(i.done.by))):f.sup?esc(L(supBy(f.sup))):'—'}</td><td class="sm">${i.notes.map(n=>esc(L(n.tx))).join('; ')}</td></tr>`).join(''):`<tr><td colspan="7" class="empty">${t('noRec')}</td></tr>`}
+ <td><span class="pill ${st==='done'?'g':st==='late'?'y':'r'}">${st==='done'?t('completed'):st==='late'?t('doneLate'):t('notDone')}</span></td><td class="nw">${i.done?esc(L(supBy(i.done.by))):f.sup?esc(supsL(f)):'—'}</td><td class="sm">${i.notes.map(n=>esc(L(n.tx))).join('; ')}</td></tr>`).join(''):`<tr><td colspan="7" class="empty">${t('noRec')}</td></tr>`}
  </tbody></table></div>${rows.length>150?`<p class="sm mut" style="padding:0 16px">${t('showing')} 150 / ${rows.length} ${t('records')}</p>`:''}</section>`}
 
 /* ---------- reports ---------- */
@@ -767,11 +769,11 @@ function period(){const r=S.rep,now=new Date();now.setHours(12,0,0,0);let a,b=ne
  if(r.p==='day')a=new Date(now);else if(r.p==='month')a=new Date(now.getFullYear(),now.getMonth(),1,12);else if(r.p==='year')a=new Date(now.getFullYear(),0,1,12);
  else{a=new Date((r.from||dk(new Date(Date.now()-6*864e5)))+'T12:00');b=new Date((r.to||dk(now))+'T12:00');if(b>now)b=now;if(a>b)a=new Date(b)}
  return[a,b]}
-function report(){const r=S.rep,[a,b]=period(),RD=rangeData();if(!RD)return null;const fl=FLOORS.filter(f=>f.active&&(!r.type||f.type===r.type)&&(!r.f||f.id===r.f)&&(!r.s||f.sup===r.s));
+function report(){const r=S.rep,[a,b]=period(),RD=rangeData();if(!RD)return null;const fl=FLOORS.filter(f=>f.active&&(!r.type||f.type===r.type)&&(!r.f||f.id===r.f)&&(!r.s||(f.sups||[]).includes(r.s)));
  const per={},days=[];for(const f of fl)per[f.id]={n:0,c:0,l:0,nt:0};
  const tdk=today(),live=CFG.GO_LIVE||'',active=new Set(Object.keys(RD.idx).map(k=>k.split('|')[1]));for(let d=new Date(a);d<=b;d=new Date(+d+864e5)){if(live?dk(d)<live:(dk(d)!==tdk&&!active.has(dk(d))))continue;let dn=0,dc=0;for(const f of fl){const s=dayStats(f,d,RD.idx),p=per[f.id];p.n+=s.n;p.c+=s.c;p.l+=s.l;p.nt+=s.nt;dn+=s.n;dc+=s.c}if(dk(d)!==tdk||+a===+b)days.push({d:new Date(d),n:dn,c:dc})}
  const tot=Object.values(per).reduce((x,p)=>({n:x.n+p.n,c:x.c+p.c,l:x.l+p.l,nt:x.nt+p.nt}),{n:0,c:0,l:0,nt:0});
- const sups={};for(const f of fl)if(f.sup){const s=sups[f.sup]=sups[f.sup]||{n:0,c:0,l:0,fl:[]};const p=per[f.id];s.n+=p.n;s.c+=p.c;s.l+=p.l;s.fl.push(f.id)}
+ const sups={};for(const f of fl)(f.sups||[]).forEach(id=>{const s=sups[id]=sups[id]||{n:0,c:0,l:0,fl:[]};const p=per[f.id];s.n+=p.n;s.c+=p.c;s.l+=p.l;s.fl.push(f.id)});
  let tr=days,mo=false;if(days.length>62){mo=true;const m={};days.forEach(x=>{const k=x.d.getFullYear()+'-'+x.d.getMonth();m[k]=m[k]||{d:new Date(x.d.getFullYear(),x.d.getMonth(),1),n:0,c:0};m[k].n+=x.n;m[k].c+=x.c});tr=Object.values(m)}
  const br=RD.rounds.filter(x=>fl.some(f=>f.id===x.Floor));
  return{a,b,fl,per,tot,sups,tr,mo,bath:{n:br.length,ok:br.filter(x=>!x.Failed).length}}}
@@ -804,7 +806,7 @@ function drawTrend(){const s=document.querySelector('#trend svg');if(!s)return;c
   s.innerHTML=g+`<path d="${area}" fill="var(--aqua)" opacity=".14"/><path d="${line}" fill="none" stroke="var(--tealt)" stroke-width="2.5" stroke-linejoin="round"/>`+v.map((y,i)=>pts.length<=31?`<circle cx="${X(i)}" cy="${Y(y)}" r="3.5" fill="var(--bg)" stroke="var(--tealt)" stroke-width="2"><title>${fD(pts[i].d,{day:'numeric',month:'short'})}: ${Math.round(y)}%</title></circle>`:'').join('')+lb};
  draw();if(S.ro)S.ro.disconnect();S.ro=new ResizeObserver(draw);S.ro.observe(s)}
 function repTSV(){const R=report(),rows=[[t('floor'),t('type'),t('supervisor'),t('tasks'),t('completed'),t('notDone'),t('doneLate'),t('rate')]];
- R.fl.forEach(f=>{const p=R.per[f.id];rows.push([fname(f),t('t_'+f.type),f.sup?L(supBy(f.sup)):t('none'),p.n,p.c,p.n-p.c,p.l,pct(p.c,p.n)+'%'])});
+ R.fl.forEach(f=>{const p=R.per[f.id];rows.push([fname(f),t('t_'+f.type),f.sup?supsL(f):t('none'),p.n,p.c,p.n-p.c,p.l,pct(p.c,p.n)+'%'])});
  rows.push(['Total','','',R.tot.n,R.tot.c,R.tot.n-R.tot.c,R.tot.l,pct(R.tot.c,R.tot.n)+'%']);return{R,rows}}
 
 /* ---------- management ---------- */
@@ -818,7 +820,7 @@ function mFloors(){return `<section class="card"><div class="scroll"><table clas
  ${FLOORS.map(f=>{const tl=tasksFor(f);return `<tr style="${f.active?'':'opacity:.55'}"><td><span class="fnum" style="width:38px;height:38px;font-size:16px">${f.id}</span></td><td><b>${esc(fname(f))}</b></td>
  <td><select class="in" style="min-height:40px" data-c="ftype" data-id="${f.id}" aria-label="${t('type')}">${Object.keys(TPL).map(k=>`<option value="${k}" ${f.type===k?'selected':''}>${esc(t('t_'+k))}</option>`).join('')}</select></td>
  <td class="r num">${new Set(tl.map(x=>x.a)).size}</td><td class="r num">${tl.length}</td>
- <td><select class="in" style="min-height:40px" data-c="fsup" data-id="${f.id}" aria-label="${t('supervisor')}">${supOpts(f.sup)}</select></td>
+ <td><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${(f.sups||[]).length?f.sups.map(id=>`<span class="chip">${esc(L(supBy(id)))}</span>`).join(''):`<span class="mut sm">${t('none')}</span>`}<button class="btn mini ghost" data-a="fsups" data-id="${f.id}">${t('edit')}</button></div></td>
  <td><button class="tg ${f.active?'on':''}" data-a="factive" data-id="${f.id}" aria-label="${t('active')}" aria-pressed="${f.active}"></button></td></tr>`}).join('')}</tbody></table></div></section>
  <div class="note">${ic('alert')}<span>${t('appliesTom')}</span></div>`}
 function mCheck(){
@@ -851,9 +853,9 @@ function mAcc(){return `<section class="card"><h3 style="padding:18px 18px 4px;f
  ${SUPS.map(s=>`<tr style="${s.st==='inactive'?'opacity:.55':''}"><td><div style="display:flex;gap:10px;align-items:center"><span class="av" style="width:34px;height:34px;font-size:13px">${ini(s.en)}</span><b>${esc(L(s))}</b></div></td><td class="num">${s.id}</td>
  <td>${supFloors(s.id).map(f=>`<span class="chip">${f.id}</span>`).join('')||'<span class="mut">—</span>'} <button class="btn mini ghost" data-a="assign" data-id="${s.id}">${t('assign')}</button></td>
  <td><span class="pill ${s.st==='active'?'g':s.st==='locked'?'r':s.st==='new'?'y':'n'}">${s.st==='locked'?ic('lock'):''}${t('s_'+s.st)}</span></td>
- <td class="nw">${s.st==='locked'?`<button class="btn mini pri" data-a="unlock" data-id="${s.id}">${t('unlock')}</button> `:''}<button class="btn mini" data-a="rpin" data-id="${s.id}">${t('resetPin')}</button> <button class="btn mini ${s.st==='inactive'?'':'dan'}" data-a="sact" data-id="${s.id}">${s.st==='inactive'?t('act'):t('deact')}</button></td></tr>`).join('')||`<tr><td colspan="5" class="empty">${t('noRec')}</td></tr>`}</tbody></table></div></section>
+ <td class="nw"><button class="btn mini" data-a="editSup" data-id="${s.id}">${t('edit')}</button> ${s.st==='locked'?`<button class="btn mini pri" data-a="unlock" data-id="${s.id}">${t('unlock')}</button> `:''}<button class="btn mini" data-a="rpin" data-id="${s.id}">${t('resetPin')}</button> <button class="btn mini ${s.st==='inactive'?'':'dan'}" data-a="sact" data-id="${s.id}">${s.st==='inactive'?t('act'):t('deact')}</button></td></tr>`).join('')||`<tr><td colspan="5" class="empty">${t('noRec')}</td></tr>`}</tbody></table></div></section>
  <section class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 18px 4px"><h3 style="font-size:17px;margin:0">${t('mgrs')}</h3><button class="btn mini pri" data-a="addMgr">${ic('plus')} ${t('addMgr')}</button></div><div class="scroll"><table class="stack"><thead><tr><th>${t('name')}</th><th>${t('email')}</th><th>${t('role')}</th><th>${t('status')}</th><th></th></tr></thead><tbody>
- ${MGRS.map(m=>`<tr style="${m.st==='inactive'?'opacity:.55':''}"><td><b>${esc(m.en)}</b></td><td class="sm">${esc(m.id)}</td><td>${esc(m.role)}</td><td><span class="pill ${m.st==='active'?'g':'n'}">${m.st==='active'?t('s_active'):t('s_inactive')}</span></td><td>${m.id===S.user?'':`<button class="btn mini ${m.st==='active'?'dan':''}" data-a="mact" data-id="${esc(m.id)}">${m.st==='active'?t('deact'):t('act')}</button>`}</td></tr>`).join('')}</tbody></table></div></section>`}
+ ${MGRS.map(m=>`<tr style="${m.st==='inactive'?'opacity:.55':''}"><td><b>${esc(m.en)}</b></td><td class="sm">${esc(m.id)}</td><td>${esc(m.role)}</td><td><span class="pill ${m.st==='active'?'g':'n'}">${m.st==='active'?t('s_active'):t('s_inactive')}</span></td><td class="nw"><button class="btn mini" data-a="editMgr" data-id="${esc(m.id)}">${t('edit')}</button> ${m.id===S.user?'':`<button class="btn mini ${m.st==='active'?'dan':''}" data-a="mact" data-id="${esc(m.id)}">${m.st==='active'?t('deact'):t('act')}</button>`}</td></tr>`).join('')}</tbody></table></div></section>`}
 function mData(){return `<div class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
  <section class="card panel"><div class="mark" style="background:var(--panel);color:var(--tealt);margin-bottom:12px">${ic('db')}</div><h3 style="margin-bottom:6px">${t('wb')}</h3><p class="sm mut" style="margin:0 0 12px">${t('wbS')}</p>${CFG.WORKBOOK_URL?`<a class="btn mini pri" href="${esc(CFG.WORKBOOK_URL)}" target="_blank" rel="noopener">${t('wbOpen')}</a>`:''}</section>
  <section class="card panel"><div class="mark" style="background:var(--panel);color:var(--tealt);margin-bottom:12px">${ic('hist')}</div><h3 style="margin-bottom:6px">${t('bk1')}</h3><p class="sm mut" style="margin:0">${t('bkOd')}</p></section>
@@ -962,7 +964,7 @@ function rangeData(){const[a,b]=period(),k=dk(a)+'|'+dk(b);if(S.range&&S.range.k
     const tk=[...Object.values(TPL).flat(),...FLOORS.flatMap(f=>f.extra)].find(x=>x.id===String(r.Task));if(tk&&tk.f!=='weekly'){const due=SLOTS[tk.f][+r.Slot]?.[0];const m=ts(r.DoneAt);const dm=new Date(m).getHours()*60+new Date(m).getMinutes();if(due!=null&&dm>due+60)o.l++}});
    S.range={k,idx,rounds:(j.rounds||[]).filter(r=>r&&r.ID)};S.rangeBusy=null;paint()}).catch(()=>{S.rangeBusy=null;toast(t('netErr'))})}
  return null}
-const floorData=f=>({ID:f.id,Name:f.name||'',NameAR:f.nameAr||'',Type:f.type,Supervisor:f.sup||'',Active:f.active?'Yes':'No',Wings:f.wings.join(','),Shift:f.shift,DaysOff:f.daysOff.join(',')});
+const floorData=f=>({ID:f.id,Name:f.name||'',NameAR:f.nameAr||'',Type:f.type,Supervisor:(f.sups||[]).join(','),Active:f.active?'Yes':'No',Wings:f.wings.join(','),Shift:f.shift,DaysOff:f.daysOff.join(',')});
 const saveFloor=(f,add)=>save('Floors',add?'add':'update',floorData(f),'a_cfg',(add?'add ':'')+'floor '+f.id);
 const taskData=x=>({ID:x.id,FloorType:x.type,Floor:x.floor||'',Area:x.a,TaskEN:x.en,TaskAR:x.ar,Freq:x.f,Day:x.d==null?'':String(x.d),Photo:x.ph?'Yes':'No',Order:String(x.order||0),Active:x.active===false?'No':'Yes',Off:FLOORS.filter(f=>f.off.includes(x.id)).map(f=>f.id).join(','),Guide:x.g||''});
 const saveTask=(x,add)=>save('Tasks',add?'add':'update',taskData(x),'a_cfg',(add?'add task ':'task ')+x.en);
@@ -1051,18 +1053,27 @@ const A={
   <div class="fld"><label for="fs">${t('supervisor')}</label><select class="in" id="fs" name="sup">${supOpts('')}</select></div><div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('addFloor')}</button></div></form>`,'');paint()},
  addSup(){S.layer=mod(t('addSup'),`<form data-f="addSup"><div class="fld"><label for="se">${t('name')} (English)</label><input class="in" id="se" name="en" required></div><div class="fld"><label for="sa">${t('name')} (عربي)</label><input class="in" id="sa" name="ar" dir="rtl"></div>
   <div class="fld"><label for="si">${t('emp')}</label><input class="in" id="si" name="id" required></div><div class="fld"><label for="sp">${t('mobile')}</label><input class="in" id="sp" name="phone" inputmode="tel"></div>
-  <div class="fld"><label>${t('floors')}</label><div>${FLOORS.map(f=>`<label class="chip" style="cursor:pointer;padding:6px 10px"><input type="checkbox" name="fl" value="${f.id}"> ${f.id}</label>`).join('')}</div></div>
+  <div class="fld"><label>${t('floors')}</label>${selAllBtn('fl')}<div>${FLOORS.map(f=>`<label class="chip" style="cursor:pointer;padding:6px 10px"><input type="checkbox" name="fl" value="${f.id}"> ${f.id}</label>`).join('')}</div></div>
   <div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('addSup')}</button></div></form>`,'');paint()},
  addMgr(){S.layer=mod(t('addMgr'),`<form data-f="addMgr"><div class="fld"><label for="me">${t('email')}</label><input class="in" id="me" name="email" type="email" placeholder="name@kuwaithospital.com.kw" required></div><div class="fld"><label for="mn">${t('name')}</label><input class="in" id="mn" name="name" required></div>
   <div class="fld"><label for="mr">${t('role')}</label><select class="in" id="mr" name="role"><option>Manager</option><option>Admin</option></select></div><div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('addMgr')}</button></div></form>`,'');paint()},
+ editSup(el){const s=supBy(el.dataset.id);S.layer=mod(t('edit')+' — '+L(s),`<form data-f="editSup" data-id="${esc(s.id)}"><div class="fld"><label for="ese">${t('name')} (English)</label><input class="in" id="ese" name="en" value="${esc(s.en)}" required></div><div class="fld"><label for="esa">${t('name')} (عربي)</label><input class="in" id="esa" name="ar" dir="rtl" value="${esc(s.ar===s.en?'':s.ar)}"></div>
+  <div class="fld"><label for="esi">${t('emp')}</label><input class="in num" id="esi" value="${esc(s.id)}" disabled><span class="xs mut">${t('empFixed')}</span></div><div class="fld"><label for="esp">${t('mobile')}</label><input class="in num" id="esp" name="phone" inputmode="tel" value="${esc(s.phone||'')}"></div>
+  <div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('saveB')}</button></div></form>`,'');paint()},
+ editMgr(el){const m=MGRS.find(x=>x.id===el.dataset.id),me=m.id===S.user;S.layer=mod(t('edit')+' — '+m.en,`<form data-f="editMgr" data-id="${esc(m.id)}"><div class="fld"><label for="eme">${t('email')}</label><input class="in" id="eme" name="email" type="email" value="${esc(m.id)}" ${me?'disabled':''} required>${me?`<span class="xs mut">${t('selfFixed')}</span>`:''}</div><div class="fld"><label for="emn">${t('name')}</label><input class="in" id="emn" name="name" value="${esc(m.en)}" required></div>
+  <div class="fld"><label for="emr">${t('role')}</label><select class="in" id="emr" name="role" ${me?'disabled':''}>${['Manager','Admin'].map(r=>`<option ${m.role===r?'selected':''}>${r}</option>`).join('')}</select></div><div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('saveB')}</button></div></form>`,'');paint()},
+ fsups(el){const fl=FLOORS.find(x=>x.id===el.dataset.id),list=SUPS.filter(s=>s.st!=='inactive');S.layer=mod(t('supervisor')+' — '+fname(fl),list.length?`<form data-f="fsups" data-id="${fl.id}">${selAllBtn('sp')}<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px">${list.map(s=>`<label class="card" style="display:flex;gap:10px;align-items:center;padding:10px 12px;cursor:pointer;box-shadow:none"><input type="checkbox" name="sp" value="${esc(s.id)}" ${(fl.sups||[]).includes(s.id)?'checked':''} style="width:20px;height:20px"><span><b>${esc(L(s))}</b><span class="xs mut" style="display:block">${esc(s.id)}</span></span></label>`).join('')}</div>
+  <div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('saveB')}</button></div></form>`:`<p class="mut">${t('noSups')}</p>`,'');paint()},
+ selAll(el){const f=el.closest('form'),bx=[...f.querySelectorAll('input[type=checkbox][name="'+el.dataset.n+'"]')],all=bx.every(x=>x.checked);bx.forEach(x=>x.checked=!all);el.textContent=all?t('selAll'):t('clearAll')},
  mact(el){const m=MGRS.find(x=>x.id===el.dataset.id);m.st=m.st==='active'?'inactive':'active';save('Managers','update',{Email:m.id,Active:m.st==='active'?'Yes':'No'},'a_cfg','manager '+m.id);paint()},
- assign(el){const s=supBy(el.dataset.id);S.layer=mod(t('assign')+' — '+L(s),`<form data-f="assign" data-id="${s.id}"><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">${FLOORS.map(f=>`<label class="card" style="display:flex;gap:10px;align-items:center;padding:10px 12px;cursor:pointer;box-shadow:none"><input type="checkbox" name="fl" value="${f.id}" ${f.sup===s.id?'checked':''} style="width:20px;height:20px"><span><b>${esc(fname(f))}</b><span class="xs mut" style="display:block">${f.sup&&f.sup!==s.id?esc(L(supBy(f.sup))):f.sup?'':t('none')}</span></span></label>`).join('')}</div>
-  <div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('save')}</button></div></form>`,'');paint()},
+ assign(el){const s=supBy(el.dataset.id);S.layer=mod(t('assign')+' — '+L(s),`<form data-f="assign" data-id="${s.id}">${selAllBtn('fl')}<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">${FLOORS.map(f=>`<label class="card" style="display:flex;gap:10px;align-items:center;padding:10px 12px;cursor:pointer;box-shadow:none"><input type="checkbox" name="fl" value="${f.id}" ${(f.sups||[]).includes(s.id)?'checked':''} style="width:20px;height:20px"><span><b>${esc(fname(f))}</b><span class="xs mut" style="display:block">${esc((f.sups||[]).filter(x=>x!==s.id).map(x=>L(supBy(x))).join(', '))}</span></span></label>`).join('')}</div>
+  <div class="mfoot"><button type="button" class="btn" data-a="closeL">${t('cancel')}</button><button class="btn pri">${t('saveB')}</button></div></form>`,'');paint()},
  unlock(el){const s=supBy(el.dataset.id);s.st='active';saveSup({EmpNo:s.id,Status:'Active',Fails:'0'},'a_cfg','unlock '+s.id);toast(t('unlock')+' — '+L(s));paint()},
  async rpin(el){const s=supBy(el.dataset.id),p=String(1000+crypto.getRandomValues(new Uint32Array(1))[0]%9000);s.st='new';saveSup({EmpNo:s.id,PinHash:await pinHash(s.id,p),Status:'New',Fails:'0'},'a_cfg','reset PIN '+s.id);
   S.layer=mod(t('tempPin'),`<div style="font-size:44px;font-weight:700;letter-spacing:.3em;text-align:center;padding:16px;background:var(--panel);border-radius:14px" class="num">${p}</div><p class="mut sm">${t('tempPinS')}</p>`,`<button class="btn pri" data-a="closeL">${t('close')}</button>`,esc(L(s))+' · '+s.id);paint()},
  sact(el){const s=supBy(el.dataset.id);s.st=s.st==='inactive'?'active':'inactive';saveSup({EmpNo:s.id,Status:s.st==='inactive'?'Inactive':'Active'},'a_cfg',(s.st==='inactive'?'deactivate ':'activate ')+s.id);paint()}
 };
+const selAllBtn=n=>`<button type="button" class="btn mini ghost" style="margin:0 0 8px" data-a="selAll" data-n="${n}">${t('selAll')}</button>`;
 const findT=id=>{for(const k in TPL){const x=TPL[k].find(y=>y.id===id);if(x)return x}for(const f of FLOORS){const x=f.extra.find(y=>y.id===id);if(x)return x}};
 function complete(i,extra={}){saveComp(i,Object.assign({Status:'Done',DoneBy:S.user,DoneAt:iso()},extra.tx?{Note:extra.tx,NoteBy:S.user,NoteAt:iso()}:{},extra.path?{Photo:extra.path}:{}),'a_done');toast(t('toastDone'))}
 const F={
@@ -1080,13 +1091,17 @@ const F={
  mundo(f){const i=findI(f.dataset.k);saveComp(i,{Status:'Undone',UndoBy:S.user,UndoAt:iso(),Reason:f.r.value.trim()},'a_undo');S.layer='';toast(t('toastUndo'));paint()},
  addTask(f){const scope=S.cscope,x={id:'T'+Date.now().toString(36).toUpperCase(),type:S.ctype,floor:scope==='tpl'?'':scope,a:f.a.value,en:f.en.value.trim(),ar:f.ar.value.trim(),f:f.f.value,d:f.f.value==='weekly'&&f.d.value!==''?+f.d.value:null,ph:f.ph.checked,order:999,active:true};
   if(scope==='tpl'){TPL[S.ctype].push(x);x.order=TPL[S.ctype].length*10}else FLOORS.find(z=>z.id===scope).extra.push(x);saveTask(x,true);cfg();paint()},
- addFloor(f){const id=f.id.value.trim().toUpperCase();if(FLOORS.some(x=>x.id===id))return;const fl={id,name:f.name.value.trim(),nameAr:'',type:f.type.value,sup:f.sup.value||null,active:true,off:[],extra:[],shift:'sh2',daysOff:[],wings:['L','R']};
+ addFloor(f){const id=f.id.value.trim().toUpperCase();if(FLOORS.some(x=>x.id===id))return;const fl={id,name:f.name.value.trim(),nameAr:'',type:f.type.value,sup:f.sup.value||null,sups:f.sup.value?[f.sup.value]:[],active:true,off:[],extra:[],shift:'sh2',daysOff:[],wings:['L','R']};
   FLOORS.push(fl);S.day[id]=[];saveFloor(fl,true);S.layer='';cfg();paint()},
  async addSup(f){const id=f.id.value.trim().toUpperCase();if(SUPS.some(s=>s.id===id)){toast(t('exists'));return}const p=String(1000+crypto.getRandomValues(new Uint32Array(1))[0]%9000);
   const s={id,en:f.en.value.trim(),ar:f.ar.value.trim()||f.en.value.trim(),st:'new',phone:f.phone.value.trim()};SUPS.push(s);
   save('Supervisors','add',{EmpNo:id,Name:s.en,NameAR:s.ar,PinHash:await pinHash(id,p),Status:'New',Fails:'0',Phone:s.phone},'a_cfg','add supervisor '+id);
-  [...f.querySelectorAll('[name=fl]:checked')].forEach(c=>{const fl=FLOORS.find(x=>x.id===c.value);fl.sup=id;saveFloor(fl)});
+  [...f.querySelectorAll('[name=fl]:checked')].forEach(c=>{const fl=FLOORS.find(x=>x.id===c.value);setSups(fl,[...(fl.sups||[]),id]);saveFloor(fl)});
   S.layer=mod(t('tempPin'),`<div style="font-size:44px;font-weight:700;letter-spacing:.3em;text-align:center;padding:16px;background:var(--panel);border-radius:14px" class="num">${p}</div><p class="mut sm">${t('tempPinS')}</p>`,`<button class="btn pri" data-a="closeL">${t('close')}</button>`,esc(s.en)+' · '+id);paint()},
+ editSup(f){const s=supBy(f.dataset.id),en=f.en.value.trim(),ar=f.ar.value.trim()||en,ph=f.phone.value.trim();s.en=en;s.ar=ar;s.phone=ph;saveSup({EmpNo:s.id,Name:en,NameAR:ar,Phone:ph},'a_cfg','edit supervisor '+s.id);S.layer='';toast(t('savedT'));paint()},
+ editMgr(f){const old=f.dataset.id,m=MGRS.find(x=>x.id===old),me=old===S.user,em=me?old:f.email.value.trim().toLowerCase(),nm=f.name.value.trim(),role=me?m.role:f.role.value;
+  if(em!==old&&MGRS.some(x=>x.id===em)){toast(t('exists'));return}
+  m.id=em;m.en=nm;m.ar=nm;m.role=role;save('Managers','update',{Email:em,Name:nm,Role:role},'a_cfg','edit manager '+old+(em!==old?' → '+em:''),old);S.layer='';toast(t('savedT'));paint()},
  addMgr(f){const em=f.email.value.trim().toLowerCase();if(MGRS.some(m=>m.id===em)){toast(t('exists'));return}MGRS.push({id:em,en:f.name.value.trim(),ar:f.name.value.trim(),role:f.role.value,st:'active'});
   save('Managers','add',{Email:em,Name:f.name.value.trim(),Role:f.role.value,Active:'Yes'},'a_cfg','add manager '+em);S.layer='';paint()},
  async bround(f,e){const fid=f.dataset.fid,w=f.dataset.w,i=+f.dataset.i,day=shiftDay(),sh=bathData()[fid][w],r=sh.rounds[i];
@@ -1129,7 +1144,8 @@ const F={
  addRoom(f){const id=f.room.value.trim();if(!id)return;const ex=ROOMS.find(x=>x.id===id);if(ex){toast(t('exists'));return}const r={id,floor:f.floor.value,order:ROOMS.filter(x=>x.floor===f.floor.value).length+1,active:true};ROOMS.push(r);save('Rooms','add',{Room:id,Floor:r.floor,Order:String(r.order),Active:'Yes'},'a_cfg','add room '+id);paint()},
  addRitem(f){const x={k:'R'+Date.now().toString(36).toUpperCase(),en:f.en.value.trim(),ar:f.ar.value.trim(),on:true,order:(RITEMS.length+1)*10};RITEMS.push(x);save('RoomItems','add',{Key:x.k,EN:x.en,AR:x.ar,Order:String(x.order),Active:'Yes'},'a_cfg','room item '+x.en);paint()},
  addBitem(f){const x={k:'X'+Date.now().toString(36).toUpperCase(),en:f.en.value.trim(),ar:f.ar.value.trim(),on:true,order:(BITEMS.length+1)*10};BITEMS.push(x);saveItem(x,true);paint()},
- assign(f){const id=f.dataset.id;[...f.querySelectorAll('[name=fl]')].forEach(c=>{const fl=FLOORS.find(x=>x.id===c.value),was=fl.sup;if(c.checked)fl.sup=id;else if(fl.sup===id)fl.sup=null;if(fl.sup!==was)saveFloor(fl)});S.layer='';paint()}
+ assign(f){const id=f.dataset.id;[...f.querySelectorAll('[name=fl]')].forEach(c=>{const fl=FLOORS.find(x=>x.id===c.value),cur=fl.sups||[],has=cur.includes(id);if(c.checked&&!has){setSups(fl,[...cur,id]);saveFloor(fl)}else if(!c.checked&&has){setSups(fl,cur.filter(x=>x!==id));saveFloor(fl)}});S.layer='';toast(t('savedT'));paint()},
+ fsups(f){const fl=FLOORS.find(x=>x.id===f.dataset.id);setSups(fl,[...f.querySelectorAll('[name=sp]:checked')].map(c=>c.value));saveFloor(fl);S.layer='';toast(t('savedT'));paint()}
 };
 function cfg(d){if(S.cache[today()])S.day=buildDay(new Date(),S.cache[today()].comp);toast(t('savedT'))}
 /* ================= paint & events ================= */
@@ -1160,7 +1176,6 @@ document.addEventListener('change',async e=>{const el=e.target;S.last=Date.now()
  if(c==='bitem'){const x=BITEMS.find(y=>y.k===el.dataset.k);x.on=el.checked;saveItem(x);return}
  const f=FLOORS.find(x=>x.id===el.dataset.id);
  if(c==='ftype'){f.type=el.value;saveFloor(f)}
- if(c==='fsup'){f.sup=el.value||null;saveFloor(f)}
  if(c==='fshift'){f.shift=el.value;saveFloor(f)}
  if(c==='tfreq'){const x=findT(el.dataset.id);x.f=el.value;saveTask(x)}
  if(c==='tday'){const x=findT(el.dataset.id);x.d=el.value===''?null:+el.value;saveTask(x)}
